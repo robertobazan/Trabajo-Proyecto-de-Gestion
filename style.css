@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.msg{
+    color: red;
+    font-size: 18px;
+}
+
+/* Page background and layout for auth pages */
+.auth-page{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f7f4fb 0%, #e8f0ff 100%);
+}
+
+/* Card used for login/register */
+.auth-card{
+    background-color: #ffffff;
+    text-align: center;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+    border-radius: 0.75rem;
+    padding: 1.75rem;
+    width: 100%;
+    max-width: 440px;
+}
+
+/* Small improvements for user/admin pages */
+.user-page,
+.admin-page{
+    padding: 3rem 1rem;
+}
+
+/* Make validation/error messages visible but not too big */
+.msg{
+    color: #d9534f;
+    font-size: 0.95rem;
+}
+
+/* Form inputs spacing */
+.auth-card .form-control,
+.auth-card .form-select{
+    height: calc(2.25rem + 12px);
+}
+
+@media (max-width: 480px){
+    .auth-card{ padding: 1rem; }
+}
